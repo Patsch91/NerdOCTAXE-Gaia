@@ -80,7 +80,6 @@ flowchart LR
 | Size | 270 × 200 mm |
 | Layers / thickness | 6 / 1.6 mm |
 | Copper | 2 oz outer, 1 oz inner |
-| Solder mask / silkscreen | black / white |
 | Surface finish | ENIG recommended (fine-pitch parts, gold logo) |
 
 Production files are not included. You can generate them from KiCad, for example with the
