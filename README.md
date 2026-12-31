@@ -35,15 +35,6 @@ regulator, its own fuse and its own CPU cooler, which spreads current and heat a
 | **Expansion** | optional CAN bus to link several miners |
 | **PCB** | 270 × 200 mm, 6 layers, 1.6 mm |
 
-**Design targets, calculated and not yet measured:**
-
-| Setting | Per ASIC | Whole board |
-|---|---|---|
-| Hashrate at 350 MHz / 0.94 V | ~2.5 TH/s | ~20 TH/s |
-| Expected ASIC power (~10–11 J/TH) | ~25–28 W | ~200–220 W |
-| Design limit for ASIC power | 35 W | 280 W |
-
-Regulator losses, fans and the display come on top.
 
 ## Status
 
@@ -53,7 +44,7 @@ Regulator losses, fans and the display come on top.
 - [ ] First prototype assembled
 - [ ] Voltages, phase detection and temperatures verified
 - [ ] Hashrate, power and thermals measured
-- [ ] Gaia support released in the firmware
+- [ ] Gaia support in the firmware
 
 ## Block diagram
 
@@ -92,7 +83,7 @@ flowchart LR
 | Solder mask / silkscreen | black / white |
 | Surface finish | ENIG recommended (fine-pitch parts, gold logo) |
 
-Production files are not included yet. You can generate them from KiCad, for example with the
+Production files are not included. You can generate them from KiCad, for example with the
 Fabrication Toolkit plugin.
 
 ### Parts
@@ -148,47 +139,13 @@ points TP22 and TP25 sit next to one power stage of each half.
 
 ## Firmware
 
-The board is designed for [nerd-os-rs](https://github.com/shufps/nerd-os-rs). Support for the Gaia is
-prepared but **not yet released or tested on hardware**. It is planned to:
+The board is designed for [nerd-os-rs](https://github.com/shufps/nerd-os-rs). Support for the NerdOCTAXE-Gaia is not
+prepared or released. It is planned to:
 
 - drive both regulators and add up their current and power
 - detect 5 or 6 phases for each half automatically
 - read every ASIC temperature individually
-- keep the core voltage off if one of the regulators does not respond
 
-<details>
-<summary><b>I²C / PMBus addresses</b></summary>
-
-| Address | Part | Function |
-|---|---|---|
-| `0x2E` | EMC2302-1 | Fan control |
-| `0x43` | FXL6408 | CAN option (only if fitted) |
-| `0x48` | TMP1075 | Board temperature, ASICs 0–3 |
-| `0x49` | TMP1075 | Regulator A temperature |
-| `0x4A` | TMP1075 | Board temperature, ASICs 4–7 |
-| `0x4B` | TMP1075 | Regulator B temperature |
-| `0x4C` | TMP451A | Diode temperatures, ASICs 0–3 |
-| `0x4E` | TMP451J | Diode temperatures, ASICs 4–7 |
-| `0x71` | TPS53667 | Vcore A, ASICs 0–3 |
-| `0x72` | TPS53667 | Vcore B, ASICs 4–7 |
-
-</details>
-
-<details>
-<summary><b>T-Display-S3 pin assignment</b></summary>
-
-| GPIO | Function |
-|---|---|
-| 1 | ASIC reset |
-| 2, 12 | Temperature multiplexer select (A0, A1) |
-| 10 | Core voltage enable, both regulators |
-| 11 | Regulators ready |
-| 13 | LDO enable (0.8 V / 1.2 V) |
-| 16, 21 | CAN RX, CAN TX |
-| 17, 18 | ASIC UART TX, RX |
-| 43, 44 | I²C SCL, SDA |
-
-</details>
 
 ## Repository
 
@@ -220,7 +177,7 @@ This project would not exist without the work of others:
 If you like this project and want to support future work:
 
 ```
-bc1q0ctaxeha3lpsaaz7kpjulflw2d9p66fhkp48dk
+bc1q42hscy668hz59qv8d44d5xvnw47jyc3xkd2pf0
 ```
 
 ## License
