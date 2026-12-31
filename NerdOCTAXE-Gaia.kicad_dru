@@ -1,0 +1,89 @@
+(version 1)
+
+# Pads innerhalb desselben Bauteils: Abstand gibt der Hersteller vor.
+# Bahnen, Vias und Flaechen behalten die Abstaende ihrer Netzklasse.
+
+(rule "Pads in U1"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U1') && B.memberOfFootprint('U1')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U4"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U4') && B.memberOfFootprint('U4')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U5"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U5') && B.memberOfFootprint('U5')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U16"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U16') && B.memberOfFootprint('U16')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U18"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U18') && B.memberOfFootprint('U18')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U19"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U19') && B.memberOfFootprint('U19')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U501"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U501') && B.memberOfFootprint('U501')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U504"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U504') && B.memberOfFootprint('U504')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U505"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U505') && B.memberOfFootprint('U505')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U516"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U516') && B.memberOfFootprint('U516')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U518"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U518') && B.memberOfFootprint('U518')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U519"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U519') && B.memberOfFootprint('U519')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U21"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U21') && B.memberOfFootprint('U21')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U23"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U23') && B.memberOfFootprint('U23')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U32"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U32') && B.memberOfFootprint('U32')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U33"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U33') && B.memberOfFootprint('U33')")
+	(constraint clearance (min 0.15mm))
+)
+
+(rule "Pads in U39"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U39') && B.memberOfFootprint('U39')")
+	(constraint clearance (min 0.15mm))
+)

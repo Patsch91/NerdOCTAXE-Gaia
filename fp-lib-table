@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "NerdOCTAXE-Gaia")(type "KiCad")(uri "${KIPRJMOD}/NerdOCTAXE-Gaia.pretty")(options "")(descr "Projekt-Footprints"))
+)

@@ -1,0 +1,402 @@
+(footprint "Cooler_AXP120_X67_X77"
+	(version 20251024)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "HS**"
+		(at 0 -80 0)
+		(layer "F.SilkS")
+		(uuid "1adb1953-c71a-486c-a3ad-d2d02f7780a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.191)
+			)
+		)
+	)
+	(property "Value" "AXP120-X67/X77"
+		(at 0 -77 0)
+		(layer "F.Fab")
+		(uuid "4460bf58-2461-4baa-a968-8cb1d0fae358")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.191)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bce7b3d4-c01f-48ab-afb1-9a8c7599d129")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.191)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e15f8e9b-6f06-4550-9b82-7ab45c10bd32")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.191)
+			)
+		)
+	)
+	(property "Description" "Thermalright AXP120-X67/X77, Intel LGA115x-Lochbild 75x75 (4 mm NPTH). Ursprung = Coldplate-Mitte. Ueberstand Richtung -Y, Heatpipes Richtung +Y. Halteschienen 14 x 91 mm bei x=+-37,5 (keine Bauteile), ohne Backplate: unten nur Schraubenkoepfe an den Bohrungen (je 10 mm frei)."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "42a7d280-baee-48b5-9779-8d036cac7f97")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.191)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -61 -86)
+		(end 61 46)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4b9171a4-4e2f-4c2a-82f0-6784d179b53a")
+	)
+	(fp_rect
+		(start -20 -20)
+		(end 20 20)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9de88bf5-efdc-4081-ba76-ffc5c76c7f70")
+	)
+	(fp_rect
+		(start -60 -77)
+		(end 60 24)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9921affe-9bb8-4268-b1d8-3adbc3b99eac")
+	)
+	(fp_rect
+		(start -61 22)
+		(end 61 46)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "cd471b66-fa42-4764-a03b-47cb6fe67498")
+	)
+	(fp_text user "Huellkurve AXP120-X67 + X77 (132 x 122)"
+		(at 0 -83 0)
+		(layer "F.Fab")
+		(uuid "f7bcd67d-c386-413b-9e24-a5d6b410bf09")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.225)
+			)
+		)
+	)
+	(fp_text user "Coldplate 40x40"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6b673bbb-f221-4e88-9d55-dec1b97ba06a")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(fp_text user "Heatpipes: nur flache Bauteile"
+		(at 0 34 0)
+		(layer "Dwgs.User")
+		(uuid "fd564c97-10e0-45f9-8118-a63face3dd19")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.225)
+			)
+		)
+	)
+	(fp_text user "Phasen unter dem Ueberstand (Lamellen > ca. 20 mm ueber PCB)"
+		(at 0 -50 0)
+		(layer "Dwgs.User")
+		(uuid "86ef8555-541b-4b13-924f-d90af5af4e84")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.225)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -37.5 -37.5)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2c3983cc-1001-45e8-9413-8ac4ac913957")
+	)
+	(pad "" np_thru_hole circle
+		(at -37.5 37.5)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "bee4c5c1-a5db-4b8d-a443-a234c64f34c7")
+	)
+	(pad "" np_thru_hole circle
+		(at 37.5 -37.5)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "defaa179-48ce-4e7f-814e-307442a34e15")
+	)
+	(pad "" np_thru_hole circle
+		(at 37.5 37.5)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "15f2af6e-4402-4164-bc05-fff36ddcec1a")
+	)
+	(fp_rect
+		(start -44.5 -45.5)
+		(end -30.5 45.5)
+		(stroke
+			(width 0.25)
+			(type dot)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "43200041-fc12-4845-bd6b-7b9038290282")
+	)
+	(fp_rect
+		(start 30.5 -45.5)
+		(end 44.5 45.5)
+		(stroke
+			(width 0.25)
+			(type dot)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "56a7736d-322a-452a-b93d-741955dd7945")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(uuid "88e733ac-470c-4063-b631-248356757ada")
+		(name "Halteschiene AXP120 (keine Bauteile)")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -44.5 -45.5) (xy -30.5 -45.5) (xy -30.5 45.5) (xy -44.5 45.5)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(uuid "0f68959b-f606-4fef-917e-42336586a218")
+		(name "Halteschiene AXP120 (keine Bauteile)")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 30.5 -45.5) (xy 44.5 -45.5) (xy 44.5 45.5) (xy 30.5 45.5)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "a49080a3-e059-4953-80fc-b09b6c2b77ee")
+		(name "Bohrung: kein Kupfer")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -32.5007 -37.5) (xy -32.8816 -35.5872) (xy -33.9645 -33.9645) (xy -35.5872 -32.8816) (xy -37.5 -32.5007) (xy -39.4128 -32.8816) (xy -41.0355 -33.9645) (xy -42.1184 -35.5872) (xy -42.4993 -37.5) (xy -42.1184 -39.4128) (xy -41.0355 -41.0355) (xy -39.4128 -42.1184) (xy -37.5 -42.4993) (xy -35.5872 -42.1184) (xy -33.9645 -41.0355) (xy -32.8816 -39.4128)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "c1455dbe-66f3-4460-91ec-07bf0caf359c")
+		(name "Bohrung: kein Kupfer")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -32.5007 37.5) (xy -32.8816 39.4128) (xy -33.9645 41.0355) (xy -35.5872 42.1184) (xy -37.5 42.4993) (xy -39.4128 42.1184) (xy -41.0355 41.0355) (xy -42.1184 39.4128) (xy -42.4993 37.5) (xy -42.1184 35.5872) (xy -41.0355 33.9645) (xy -39.4128 32.8816) (xy -37.5 32.5007) (xy -35.5872 32.8816) (xy -33.9645 33.9645) (xy -32.8816 35.5872)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "ef27dc39-fb8c-4a03-a8ea-ea77efe3c95c")
+		(name "Bohrung: kein Kupfer")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 42.4993 -37.5) (xy 42.1184 -35.5872) (xy 41.0355 -33.9645) (xy 39.4128 -32.8816) (xy 37.5 -32.5007) (xy 35.5872 -32.8816) (xy 33.9645 -33.9645) (xy 32.8816 -35.5872) (xy 32.5007 -37.5) (xy 32.8816 -39.4128) (xy 33.9645 -41.0355) (xy 35.5872 -42.1184) (xy 37.5 -42.4993) (xy 39.4128 -42.1184) (xy 41.0355 -41.0355) (xy 42.1184 -39.4128)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "1877afdc-525a-4c81-90d3-e1c9b7458b21")
+		(name "Bohrung: kein Kupfer")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 42.4993 37.5) (xy 42.1184 39.4128) (xy 41.0355 41.0355) (xy 39.4128 42.1184) (xy 37.5 42.4993) (xy 35.5872 42.1184) (xy 33.9645 41.0355) (xy 32.8816 39.4128) (xy 32.5007 37.5) (xy 32.8816 35.5872) (xy 33.9645 33.9645) (xy 35.5872 32.8816) (xy 37.5 32.5007) (xy 39.4128 32.8816) (xy 41.0355 33.9645) (xy 42.1184 35.5872)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

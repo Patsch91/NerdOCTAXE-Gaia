@@ -1,0 +1,11 @@
+NerdOCTAXE-Gaia-backups/
+production/
+fabrication-toolkit-options.json
+3d/vendor/
+*.lck
+_autosave-*
+fp-info-cache
+*-bak
+*.kicad_prl
+*.rpt
+~*
