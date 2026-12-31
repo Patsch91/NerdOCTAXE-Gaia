@@ -124,17 +124,7 @@ fit their standoffs **before** mounting the coolers. Washers on these two must n
 4. Insert F3 only and check 5 V, 3.3 V and the display.
 5. Disconnect power, insert F1 and F2, then power up and watch the log.
 
-### Test points
 
-All rails and important signals are available along the bottom edge of the top side:
-
-| | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|
-| **Upper row** | VDD_A | TXD | CI | RST_N | VR_ALERT | VR_RDY | 1V2 | SDA | 5V |
-| **Lower row** | GND | RXD | RO | 3V3 | PWR_EN | 0V8 | GND | SCL | VDD_B |
-
-`12V_IN`, `12V_A` and `12V_B` (before and after the fuses) are next to the power input. The switch node
-points TP22 and TP25 sit next to one power stage of each half.
 
 ## Firmware
 
