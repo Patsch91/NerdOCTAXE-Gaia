@@ -6018,7 +6018,7 @@
 		)
 		(uuid "18ae719b-c2de-4f6d-949e-2632e030b8bf")
 	)
-	(text "Takt 25 MHz"
+	(text "25 MHz clock"
 		(exclude_from_sim no)
 		(at 365.63 24.92 0)
 		(effects
@@ -6032,7 +6032,7 @@
 		)
 		(uuid "e03d69af-833a-43b3-b3fa-d31193a94e13")
 	)
-	(text "R28: Serienwiderstand im Takt U11 -> U12 (96 mm).\nStandard 0 Ohm, bei Überschwingen 22 bis 33 Ohm.\nDirekt an U11 platzieren."
+	(text "R28: series resistor, clock U11 -> U12 (96 mm).\nDefault 0 ohm, 22 to 33 ohm if the clock rings.\nPlace directly at U11."
 		(exclude_from_sim no)
 		(at 366.63 74.37 0)
 		(effects
@@ -6044,7 +6044,7 @@
 		)
 		(uuid "16391c8f-2144-43c0-b7ae-faf48cdcc1d4")
 	)
-	(text "Entkopplung VDD_A"
+	(text "Decoupling VDD_A"
 		(exclude_from_sim no)
 		(at 20.78 203.58 0)
 		(effects
@@ -6058,7 +6058,7 @@
 		)
 		(uuid "3162a5a9-7068-4e7e-af22-f433427af4db")
 	)
-	(text "Entkopplung +0V8"
+	(text "Decoupling +0V8"
 		(exclude_from_sim no)
 		(at 156.8 203.58 0)
 		(effects
@@ -6072,7 +6072,7 @@
 		)
 		(uuid "94c742b6-3ead-4823-951e-a5fae4938f24")
 	)
-	(text "Entkopplung +1V2"
+	(text "Decoupling +1V2"
 		(exclude_from_sim no)
 		(at 252.56 203.58 0)
 		(effects
@@ -6086,7 +6086,7 @@
 		)
 		(uuid "163c83a8-25bb-4104-97d4-e861ceb33134")
 	)
-	(text "Hinweise"
+	(text "Notes"
 		(exclude_from_sim no)
 		(at 20.78 249.01 0)
 		(effects
@@ -6100,7 +6100,7 @@
 		)
 		(uuid "416832fd-c45a-4cca-8e29-b9bb248d94cd")
 	)
-	(text "Kette: ESP32 -> ASIC 0 -> ... -> ASIC 7 (CI/RO/CLK/NRST/BI/BO). Takt 25 MHz (1,2-V-Oszillator) an ASIC 0.\nROSC_SEL und LITE_PAD je 1k nach GND, VDD1..3 über 1-µF-Kette entkoppelt."
+	(text "Chain: ESP32 -> ASIC 0 -> ... -> ASIC 7 (CI/RO/CLK/NRST/BI/BO). 25 MHz clock (1.2 V oscillator) at ASIC 0.\nROSC_SEL and LITE_PAD: 1k each to GND. VDD1..3 decoupled through a chain of 1 µF capacitors."
 		(exclude_from_sim no)
 		(at 21.78 253.41 0)
 		(effects
@@ -6112,7 +6112,7 @@
 		)
 		(uuid "b7af3e4c-e3e8-4dff-9f64-394530074a75")
 	)
-	(text "ERC-Hilfssymbole"
+	(text "ERC helper symbols"
 		(exclude_from_sim no)
 		(at 148.99 249.01 0)
 		(effects
@@ -14857,7 +14857,7 @@
 				)
 			)
 		)
-		(property "Description" "Oszillator 25 MHz, 1,2 V, SMD 3,2 x 2,5 mm (IQD IQXO-691 3225-12)"
+		(property "Description" "Oscillator 25 MHz, 1.2 V, SMD 3.2 x 2.5 mm (IQD IQXO-691 3225-12)"
 			(at 387.35 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14945,7 +14945,7 @@
 				)
 			)
 		)
-		(property "LCSC Alternative" "SCTF SX3M25.000E20F30THN (= LCSC C5137262, 3,2 x 2,5 mm, 1,2 V)"
+		(property "LCSC Alternative" "SCTF SX3M25.000E20F30THN (= LCSC C5137262, 3.2 x 2.5 mm, 1.2 V)"
 			(at 387.35 46.99 0)
 			(hide yes)
 			(show_name no)

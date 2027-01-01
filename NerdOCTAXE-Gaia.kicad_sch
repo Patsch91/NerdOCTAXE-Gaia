@@ -74,7 +74,7 @@
 			(color 255 255 194 1)
 		)
 		(uuid "5170d376-8c2e-40db-9f61-bd8a22c63f4d")
-		(property "Sheetname" "Steuerung + Sensorik"
+		(property "Sheetname" "Control + Sensors"
 			(at 18 105.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -212,7 +212,7 @@
 			(color 255 255 194 1)
 		)
 		(uuid "ae1c08a4-1dca-4cf5-a8a8-6433ac9cfe0c")
-		(property "Sheetname" "Eingang + Versorgung"
+		(property "Sheetname" "Input + Power"
 			(at 18 45.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -294,7 +294,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(text "12-V-Eingang (XT90), TVS, Ferrite\nF1 -> +12V_A   20 A\nF2 -> +12V_B   20 A\nF3 -> +12V_AUX   3 A\n5 V (AP3211), 0,8 V und 1,2 V (MCP1824)"
+	(text "12 V input (XT90), TVS, ferrites\nF1 -> +12V_A   20 A\nF2 -> +12V_B   20 A\nF3 -> +12V_AUX   3 A\n5 V and 3.3 V (AP3211), 0.8 V and 1.2 V (MCP1824)"
 		(exclude_from_sim no)
 		(at 22 51 0)
 		(effects
@@ -306,7 +306,7 @@
 		)
 		(uuid "c761d100-6473-4835-ac32-a418117ac328")
 	)
-	(text "TPS53667, PMBus 0x71\n5 Phasen CSD95472Q5MC (+1 optional)\n+12V_A -> VDD_A"
+	(text "TPS53667, PMBus 0x71\n5 phases CSD95472Q5MC (+1 optional)\n+12V_A -> VDD_A"
 		(exclude_from_sim no)
 		(at 115 51 0)
 		(effects
@@ -318,7 +318,7 @@
 		)
 		(uuid "6f8e923e-71de-43e7-8f60-ceb914d79f37")
 	)
-	(text "TPS53667, PMBus 0x72\n5 Phasen CSD95472Q5MC (+1 optional)\n+12V_B -> VDD_B"
+	(text "TPS53667, PMBus 0x72\n5 phases CSD95472Q5MC (+1 optional)\n+12V_B -> VDD_B"
 		(exclude_from_sim no)
 		(at 208 51 0)
 		(effects
@@ -330,7 +330,7 @@
 		)
 		(uuid "4b4fb39e-3f9b-4f91-b6b3-8f1551ae95ce")
 	)
-	(text "T-Display-S3 (ESP32-S3)\nLüfterregler EMC2302, 2 Lüfter\nTemperatur: 4x TMP1075, 2x TMP451\nPegelwandler 3,3 V <-> 1,2 V\nCAN (optional, DNP)"
+	(text "T-Display-S3 (ESP32-S3)\nFan controller EMC2302, 2 fans\nTemperature: 4x TMP1075, 2x TMP451\nLevel shifters 3.3 V <-> 1.2 V\nCAN (optional, DNP)"
 		(exclude_from_sim no)
 		(at 22 111 0)
 		(effects
@@ -342,7 +342,7 @@
 		)
 		(uuid "af33a9e8-fd4b-4d8a-81bc-6109e54cd722")
 	)
-	(text "4x BM1373 an VDD_A\n25-MHz-Takt (1,2 V)\nKette: ESP32 -> ASIC 0 ... 3"
+	(text "4x BM1373 on VDD_A\n25 MHz clock (1.2 V)\nChain: ESP32 -> ASIC 0 ... 3"
 		(exclude_from_sim no)
 		(at 115 111 0)
 		(effects
@@ -354,7 +354,7 @@
 		)
 		(uuid "e7d8431e-ccd9-45a8-b59d-22b3dc446d7e")
 	)
-	(text "4x BM1373 an VDD_B\nKette: ASIC 4 ... 7 (Ende)"
+	(text "4x BM1373 on VDD_B\nChain: ASIC 4 ... 7 (end)"
 		(exclude_from_sim no)
 		(at 208 111 0)
 		(effects
@@ -380,7 +380,7 @@
 		)
 		(uuid "98fb611c-c66b-4415-8003-0bdc01237096")
 	)
-	(text "8x BM1373, 2x TPS53667 (je 5+1 Phasen), T-Display-S3"
+	(text "8x BM1373, 2x TPS53667 (5+1 phases each), T-Display-S3"
 		(exclude_from_sim no)
 		(at 18 30 0)
 		(effects
@@ -392,7 +392,7 @@
 		)
 		(uuid "9a3e26f7-c5c7-4d2e-a723-2cefa206bf4a")
 	)
-	(text "Alle Blätter sind über globale Labels verbunden (VDD_A, VDD_B, SCL, SDA, PWR_EN, VR_RDY, VR_ALERT, LDO_EN, UART, ASIC-Kette).\nDoppelklick auf einen Kasten öffnet das Blatt."
+	(text "All sheets are connected through global labels (VDD_A, VDD_B, SCL, SDA, PWR_EN, VR_RDY, VR_ALERT, LDO_EN, UART, ASIC chain).\nDouble-click a box to open its sheet."
 		(exclude_from_sim no)
 		(at 18 154 0)
 		(effects

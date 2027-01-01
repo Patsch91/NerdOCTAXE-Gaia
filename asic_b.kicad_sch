@@ -5630,7 +5630,7 @@
 		)
 		(uuid "9e5f5f48-cbd7-4089-a23a-133cc04c9cb2")
 	)
-	(text "Entkopplung VDD_B"
+	(text "Decoupling VDD_B"
 		(exclude_from_sim no)
 		(at 20.78 203.58 0)
 		(effects
@@ -5644,7 +5644,7 @@
 		)
 		(uuid "f209a07d-2066-4353-82e5-53f5fa12acbf")
 	)
-	(text "Entkopplung +0V8"
+	(text "Decoupling +0V8"
 		(exclude_from_sim no)
 		(at 156.8 203.58 0)
 		(effects
@@ -5658,7 +5658,7 @@
 		)
 		(uuid "014a498d-b29b-46ce-8e37-d5ee9e008043")
 	)
-	(text "Entkopplung +1V2"
+	(text "Decoupling +1V2"
 		(exclude_from_sim no)
 		(at 253.83 203.58 0)
 		(effects
@@ -5672,7 +5672,7 @@
 		)
 		(uuid "1652fa6c-1de6-4f25-85f0-ce6ed7cdf0e8")
 	)
-	(text "Hinweise"
+	(text "Notes"
 		(exclude_from_sim no)
 		(at 20.78 249.01 0)
 		(effects
@@ -5686,7 +5686,7 @@
 		)
 		(uuid "056a3856-6fd9-4a07-96f2-e5a9b6dec087")
 	)
-	(text "Letzter ASIC der Kette (ASIC 7): CO/BO/CLKO/NRSTO offen."
+	(text "Last ASIC in the chain (ASIC 7): CO/BO/CLKO/NRSTO left open."
 		(exclude_from_sim no)
 		(at 21.78 253.41 0)
 		(effects
@@ -5698,7 +5698,7 @@
 		)
 		(uuid "d6a271af-cd65-4165-a43d-8711dbe56aac")
 	)
-	(text "ERC-Hilfssymbole"
+	(text "ERC helper symbols"
 		(exclude_from_sim no)
 		(at 93.84 249.01 0)
 		(effects

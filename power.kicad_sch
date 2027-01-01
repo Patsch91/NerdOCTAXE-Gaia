@@ -5,7 +5,7 @@
 	(uuid "ae1c08a4-1dca-4cf5-a8a8-6433ac9cfe0c")
 	(paper "A3")
 	(title_block
-		(title "NerdOCTAXE-Gaia - Eingang und Versorgung")
+		(title "NerdOCTAXE-Gaia - Input and power supplies")
 		(date "2026-12-21")
 		(rev "0.1")
 		(company "NerdOCTAXE-Gaia")
@@ -4397,7 +4397,7 @@
 		)
 		(uuid "48cc976b-c063-423b-854b-39aa0d2a92c8")
 	)
-	(text "12-V-Eingang (XT90)"
+	(text "12 V input (XT90)"
 		(exclude_from_sim no)
 		(at 20.78 24.92 0)
 		(effects
@@ -4411,7 +4411,7 @@
 		)
 		(uuid "15a4bd91-4d3d-453a-b0d3-0de5d0c8f342")
 	)
-	(text "J12 = alternativer XT90 auf der Unterseite (DNP).\nNur J10 ODER J12 bestücken!"
+	(text "J12 = alternative XT90 on the bottom side (DNP).\nFit only J10 OR J12!"
 		(exclude_from_sim no)
 		(at 21.78 110.5 0)
 		(effects
@@ -4423,7 +4423,7 @@
 		)
 		(uuid "f04cf881-1454-4f44-9ebf-b6bb61994a0b")
 	)
-	(text "Sicherungen (Mini-Flachsicherung)"
+	(text "Fuses (mini blade)"
 		(exclude_from_sim no)
 		(at 108.06 24.92 0)
 		(effects
@@ -4437,7 +4437,7 @@
 		)
 		(uuid "7707490e-3cc6-4f67-bd72-e6d18420886d")
 	)
-	(text "F1 -> +12V_A (Vcore A)\nF2 -> +12V_B (Vcore B)\nF3 -> +12V_AUX (5 V, 3,3 V, Steuerung, Lüfter)"
+	(text "F1 -> +12V_A (Vcore A)\nF2 -> +12V_B (Vcore B)\nF3 -> +12V_AUX (5 V, 3.3 V, control, fans)"
 		(exclude_from_sim no)
 		(at 109.06 98.3 0)
 		(effects
@@ -4449,7 +4449,7 @@
 		)
 		(uuid "e21cf323-435d-4fc1-a64b-7e3d305e21fc")
 	)
-	(text "5-V-Wandler (AP3211)"
+	(text "5 V buck (AP3211)"
 		(exclude_from_sim no)
 		(at 178.17 24.92 0)
 		(effects
@@ -4463,7 +4463,7 @@
 		)
 		(uuid "fcf5266d-d5e3-4c53-aa7e-c45dbe599d97")
 	)
-	(text "Versorgt Treiber der Stages und Lüfter-Pegel."
+	(text "Supplies the stage drivers and the fan levels."
 		(exclude_from_sim no)
 		(at 179.17 123.92 0)
 		(effects
@@ -4475,7 +4475,7 @@
 		)
 		(uuid "80fb7f54-5028-4dee-8eb9-1ccb5b018861")
 	)
-	(text "Puffer +12V_A"
+	(text "Bulk caps +12V_A"
 		(exclude_from_sim no)
 		(at 20.78 138.12 0)
 		(effects
@@ -4489,7 +4489,7 @@
 		)
 		(uuid "64b24206-71fe-40ca-967e-0c4910f0b4a9")
 	)
-	(text "Puffer +12V_B"
+	(text "Bulk caps +12V_B"
 		(exclude_from_sim no)
 		(at 77.62 138.12 0)
 		(effects
@@ -4503,7 +4503,7 @@
 		)
 		(uuid "5a3cf6c0-522f-4d6b-a446-9cf462772d5a")
 	)
-	(text "Puffer +12V_AUX"
+	(text "Bulk caps +12V_AUX"
 		(exclude_from_sim no)
 		(at 133.5 138.12 0)
 		(effects
@@ -4517,7 +4517,7 @@
 		)
 		(uuid "f5ac6638-6aed-40ab-9a95-22e200e1461c")
 	)
-	(text "LDO 0,8 V (ASIC-IO)"
+	(text "LDO 0.8 V (ASIC I/O)"
 		(exclude_from_sim no)
 		(at 194.46 138.12 0)
 		(effects
@@ -4531,7 +4531,7 @@
 		)
 		(uuid "9c68d324-baec-44a1-a53a-43c665278751")
 	)
-	(text "EN = LDO_EN vom ESP32, R31 zieht EN beim Start auf GND."
+	(text "EN = LDO_EN from the ESP32, R31 pulls EN to GND at startup."
 		(exclude_from_sim no)
 		(at 195.46 174.91 0)
 		(effects
@@ -4543,7 +4543,7 @@
 		)
 		(uuid "29c5ed82-7f34-4070-adde-da09b4d2151d")
 	)
-	(text "LDO 1,2 V (ASIC-IO)"
+	(text "LDO 1.2 V (ASIC I/O)"
 		(exclude_from_sim no)
 		(at 293.9 138.12 0)
 		(effects
@@ -4557,7 +4557,7 @@
 		)
 		(uuid "df98bb23-93eb-4853-b90b-c296054b0c1c")
 	)
-	(text "Testpunkte"
+	(text "Test points"
 		(exclude_from_sim no)
 		(at 20.78 189.11 0)
 		(effects
@@ -4571,7 +4571,7 @@
 		)
 		(uuid "6dceef32-90bb-4f82-89b0-a54c987d6b3e")
 	)
-	(text "ERC-Hilfssymbole"
+	(text "ERC helper symbols"
 		(exclude_from_sim no)
 		(at 166.6 189.11 0)
 		(effects
@@ -5033,7 +5033,7 @@
 		)
 		(uuid "8af28bb7-233c-4f71-b69f-eaffb96067a9")
 	)
-	(text "3,3-V-Wandler (AP3211)"
+	(text "3.3 V buck (AP3211)"
 		(exclude_from_sim no)
 		(at 264.99 24.92 0)
 		(effects
@@ -5047,7 +5047,7 @@
 		)
 		(uuid "8f613c3e-e8d3-491c-9fc0-1c37825a151d")
 	)
-	(text "3,3-V-Umschaltung (TPS2116)"
+	(text "3.3 V switchover (TPS2116)"
 		(exclude_from_sim no)
 		(at 208.94 189.11 0)
 		(effects
@@ -5061,7 +5061,7 @@
 		)
 		(uuid "ebc47a1d-39dd-448c-8bbe-8096b38e7d38")
 	)
-	(text "Uout = 0,81 V x (1 + R50/R53) = 3,3 V, max. 1,5 A. Läuft nur mit 12 V (hinter F3)."
+	(text "Vout = 0.81 V x (1 + R50/R53) = 3.3 V, max. 1.5 A. Runs only with 12 V (behind F3)."
 		(exclude_from_sim no)
 		(at 265.99 121.8 0)
 		(effects
@@ -5073,7 +5073,7 @@
 		)
 		(uuid "26e7c6f6-7268-4dff-b6a6-49a03a79cc18")
 	)
-	(text "Mit 12 V: +3V3 kommt vom AP3211 (+3V3_BUCK, Vorrang).\nNur USB: +3V3 kommt vom T-Display (+3V3_DISP),\ndamit ASICs ohne 12 V einzeln geprüft werden können.\nUmschaltung bei ca. 2,8 V (R79/R80).\nNur USB: max. ca. 100 mA aus dem T-Display."
+	(text "With 12 V: +3V3 comes from the AP3211 (+3V3_BUCK, priority).\nUSB only: +3V3 comes from the T-Display (+3V3_DISP),\nso ASICs can be checked one by one without 12 V.\nSwitchover at approx. 2.8 V (R79/R80).\nUSB only: max. approx. 100 mA from the T-Display."
 		(exclude_from_sim no)
 		(at 318 228 0)
 		(effects
@@ -5671,7 +5671,7 @@
 				)
 			)
 		)
-		(property "Description" "Alternative zu J10: XT90 auf der Unterseite. Nur J10 ODER J12 bestücken"
+		(property "Description" "Alternative to J10: XT90 on the bottom side. Fit only J10 OR J12"
 			(at 63.5 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9948,7 +9948,7 @@
 				)
 			)
 		)
-		(property "Description" "AMASS XT90PW-M Stecker liegend, 45 A"
+		(property "Description" "AMASS XT90PW-M connector, horizontal, 45 A"
 			(at 35.56 38.1 0)
 			(hide yes)
 			(show_name no)

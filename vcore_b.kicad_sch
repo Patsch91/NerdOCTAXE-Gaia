@@ -6093,7 +6093,7 @@
 		)
 		(uuid "af5c4411-8f6e-44e4-ae1d-35b689603ee1")
 	)
-	(text "Kompensation + Strommessung"
+	(text "Compensation + current sensing"
 		(exclude_from_sim no)
 		(at 124.2 24.92 0)
 		(effects
@@ -6107,7 +6107,7 @@
 		)
 		(uuid "85738399-7c78-4211-887e-f23471212f43")
 	)
-	(text "Adresse + Freigabe"
+	(text "Address + enable"
 		(exclude_from_sim no)
 		(at 188.75 24.92 0)
 		(effects
@@ -6121,7 +6121,7 @@
 		)
 		(uuid "e21ca050-27a1-4be9-befa-4d08eb895de4")
 	)
-	(text "Spannungsrückführung (VSENSE)"
+	(text "Voltage feedback (VSENSE)"
 		(exclude_from_sim no)
 		(at 250.66 24.92 0)
 		(effects
@@ -6135,7 +6135,7 @@
 		)
 		(uuid "af63df3c-8da5-4d2e-825f-e912b4de3393")
 	)
-	(text "Phasenzahl"
+	(text "Phase count"
 		(exclude_from_sim no)
 		(at 324.32 24.92 0)
 		(effects
@@ -6149,7 +6149,7 @@
 		)
 		(uuid "5021f859-ba1c-4b7a-843e-e40b744fd90f")
 	)
-	(text "VREF- und TSEN-Filter an den Stufen"
+	(text "VREF and TSEN filters at the stages"
 		(exclude_from_sim no)
 		(at 355.76 24.92 0)
 		(effects
@@ -6163,7 +6163,7 @@
 		)
 		(uuid "695a9d63-3256-4d82-b24b-a73a13791d2a")
 	)
-	(text "+5V Treiberversorgung"
+	(text "+5V driver supply"
 		(exclude_from_sim no)
 		(at 457.03 24.92 0)
 		(effects
@@ -6177,7 +6177,7 @@
 		)
 		(uuid "4e62867b-920c-44cf-bd3a-44edcbf4b810")
 	)
-	(text "Anschlüsse + Testpunkte"
+	(text "Connections + test points"
 		(exclude_from_sim no)
 		(at 531.96 24.92 0)
 		(effects
@@ -6191,7 +6191,7 @@
 		)
 		(uuid "f7048739-0dcb-4ae7-a091-5cc6cd96d06e")
 	)
-	(text "ERC-Hilfssymbole"
+	(text "ERC helper symbols"
 		(exclude_from_sim no)
 		(at 592.73 24.92 0)
 		(effects
@@ -6289,7 +6289,7 @@
 		)
 		(uuid "2c2207d4-7afa-4236-9943-56343c6b1fbf")
 	)
-	(text "Ausgangspuffer VDD_B"
+	(text "Output caps VDD_B"
 		(exclude_from_sim no)
 		(at 20.78 334.88 0)
 		(effects
@@ -6303,7 +6303,7 @@
 		)
 		(uuid "b348e716-37fb-418a-b7fd-461b844361d2")
 	)
-	(text "Eingangspuffer +12V_B"
+	(text "Input caps +12V_B"
 		(exclude_from_sim no)
 		(at 198.01 334.88 0)
 		(effects
@@ -6317,7 +6317,7 @@
 		)
 		(uuid "5e01c709-b08e-4d5e-a615-c2228db8538c")
 	)
-	(text "Hinweise"
+	(text "Notes"
 		(exclude_from_sim no)
 		(at 198.01 421 0)
 		(effects
@@ -6331,7 +6331,7 @@
 		)
 		(uuid "b22d699b-c9b5-49ac-8f77-bfd3cb05595d")
 	)
-	(text "Phasenzahl: TPS53667 begrenzt die Phasen, wenn der höchste unbenutzte CSP-Pin an V3R3 liegt.\n5 Phasen (Standard): R569 = 0R bestückt, Phase 6 (Stage, Spule, Boot-C, Snubber) DNP.\n6 Phasen: R569 weglassen, Phase 6 bestücken, Firmware liest die Phasenzahl aus dem Regler (PMBus E4h).\nNVM-Modus (SKIP-NVM 100k): OCL-R / F-IMAX / VBOOT / O-USR / SLEW-MODE offen, Konfiguration per PMBus.\nPMBus-Adresse nur über ADDR-TRISE: Vcore A 16.5k/24.3k = 0x71, Vcore B 12.7k/24.3k = 0x72."
+	(text "Phase count: the TPS53667 limits the phases when the highest unused CSP pin is tied to V3R3.\n5 phases (default): R569 = 0R fitted, phase 6 (stage, inductor, boot cap, snubber) DNP.\n6 phases: omit R569, fit phase 6, the firmware reads the phase count from the controller (PMBus E4h).\nNVM mode (SKIP-NVM 100k): OCL-R / F-IMAX / VBOOT / O-USR / SLEW-MODE open, configured over PMBus.\nPMBus address set by ADDR-TRISE only: Vcore A 16.5k/24.3k = 0x71, Vcore B 12.7k/24.3k = 0x72."
 		(exclude_from_sim no)
 		(at 199.01 425.4 0)
 		(effects
@@ -10957,7 +10957,7 @@
 			)
 		)
 	)
-	(text "FCCM: Standard R587 = 0R (Regler steuert).\nTest \"immer FCCM\": R587 weglassen, R588 = 10k."
+	(text "FCCM: default R587 = 0R (controller decides).\nTest \"always FCCM\": omit R587, R588 = 10k."
 		(exclude_from_sim no)
 		(at 186.69 143.51 0)
 		(effects

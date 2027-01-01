@@ -5,7 +5,7 @@
 	(uuid "5170d376-8c2e-40db-9f61-bd8a22c63f4d")
 	(paper "A2")
 	(title_block
-		(title "NerdOCTAXE-Gaia - Steuerung und Sensorik")
+		(title "NerdOCTAXE-Gaia - Control and sensors")
 		(date "2026-12-21")
 		(rev "0.1")
 		(company "NerdOCTAXE-Gaia")
@@ -8017,7 +8017,7 @@
 		)
 		(uuid "96605dbb-9bea-4341-b2fb-117e01cff31e")
 	)
-	(text "GPIO10 PWR_EN, GPIO11 VR_RDY, GPIO13 LDO_EN\nGPIO16 CAN_RX (VR_ALERT nur an TP6)\nGPIO43/44 I2C, GPIO17/18 UART zum ASIC"
+	(text "GPIO10 PWR_EN, GPIO11 VR_RDY, GPIO13 LDO_EN\nGPIO16 CAN_RX (VR_ALERT only on TP6)\nGPIO43/44 I2C, GPIO17/18 UART to the ASICs"
 		(exclude_from_sim no)
 		(at 21.78 137.6 0)
 		(effects
@@ -8029,7 +8029,7 @@
 		)
 		(uuid "120a3c98-fd00-4f71-b856-d65b6f1bd957")
 	)
-	(text "Lüfter"
+	(text "Fans"
 		(exclude_from_sim no)
 		(at 126.39 24.92 0)
 		(effects
@@ -8043,7 +8043,7 @@
 		)
 		(uuid "93ef638c-9c78-4c9e-a810-3bc5105b7f98")
 	)
-	(text "Pegelwandler ESP32 <-> ASIC"
+	(text "Level shifters ESP32 <-> ASIC"
 		(exclude_from_sim no)
 		(at 235.65 24.92 0)
 		(effects
@@ -8057,7 +8057,7 @@
 		)
 		(uuid "3233631c-9240-42aa-804d-da40b2b776c8")
 	)
-	(text "Platinentemperatur (TMP1075)"
+	(text "Board temperature (TMP1075)"
 		(exclude_from_sim no)
 		(at 235.65 71.79 0)
 		(effects
@@ -8071,7 +8071,7 @@
 		)
 		(uuid "48b1315f-86e3-4912-a83a-e0de0bef5374")
 	)
-	(text "U37 0x48 ASIC-Block A, U17 0x4A ASIC-Block B\nU38 0x49 Stages A, U41 0x4B Stages B"
+	(text "U37 0x48 ASIC block A, U17 0x4A ASIC block B\nU38 0x49 stages A, U41 0x4B stages B"
 		(exclude_from_sim no)
 		(at 236.65 110.18 0)
 		(effects
@@ -8083,7 +8083,7 @@
 		)
 		(uuid "47ccaf35-38c8-4c2f-abd1-ee730076c875")
 	)
-	(text "Mechanische Leisten für das T-Display"
+	(text "Mechanical headers for the T-Display"
 		(exclude_from_sim no)
 		(at 333.21 24.92 0)
 		(effects
@@ -8097,7 +8097,7 @@
 		)
 		(uuid "0485497e-e60a-4585-a74f-2194dc7f3985")
 	)
-	(text "ASIC-Temperatur Block A (TMP451A, 0x4C)"
+	(text "ASIC temperature block A (TMP451A, 0x4C)"
 		(exclude_from_sim no)
 		(at 20.78 156 0)
 		(effects
@@ -8123,7 +8123,7 @@
 		)
 		(uuid "3d919c2d-9a42-4d7f-9957-60c6bcd53297")
 	)
-	(text "ASIC-Temperatur Block B (TMP451J, 0x4E)"
+	(text "ASIC temperature block B (TMP451J, 0x4E)"
 		(exclude_from_sim no)
 		(at 138.17 156 0)
 		(effects
@@ -8137,7 +8137,7 @@
 		)
 		(uuid "e71551d9-c74f-4c61-ad81-7f7e92f8b383")
 	)
-	(text "TMUX1109 (A1,A0): 00=S1 01=S2 10=S3 11=S4\nU23: U14, U15, U12, U13 (passend zum Layout)"
+	(text "TMUX1109 (A1,A0): 00=S1 01=S2 10=S3 11=S4\nU23: U14, U15, U12, U13 (matches the layout)"
 		(exclude_from_sim no)
 		(at 139.17 245.96 0)
 		(effects
@@ -8149,7 +8149,7 @@
 		)
 		(uuid "c286136d-696a-4be2-bed2-1823871542f9")
 	)
-	(text "I2C-Pull-ups"
+	(text "I2C pull-ups"
 		(exclude_from_sim no)
 		(at 256.28 156 0)
 		(effects
@@ -8163,7 +8163,7 @@
 		)
 		(uuid "563aff48-1e89-4b7e-b3bb-b5712aa19428")
 	)
-	(text "CAN-Schnittstelle (DNP, optional)"
+	(text "CAN interface (DNP, optional)"
 		(exclude_from_sim no)
 		(at 291.86 156 0)
 		(effects
@@ -8177,7 +8177,7 @@
 		)
 		(uuid "9402b95e-5cf1-4507-aba9-e0e5c8db16a7")
 	)
-	(text "Bestückt erkennt nerd-os-rs sie automatisch (FXL6408 auf 0x43, TX=GPIO21, RX=GPIO16).\nSW1 (ohne Löten): 1 ON = Slave, 2 ON = 120R-Abschluss (nur am ersten und letzten Gerät).\nJ11/J13 wie beim NerdQAxe++ (JST GH): 1 nur durchverbunden, 2 CANH, 3 CANL, 4 GND."
+	(text "If fitted, nerd-os-rs detects it automatically (FXL6408 at 0x43, TX=GPIO21, RX=GPIO16).\nSW1 (no soldering): 1 ON = slave, 2 ON = 120R termination (first and last device only).\nJ11/J13 as on the NerdQAxe++ (JST GH): 1 pass-through only, 2 CANH, 3 CANL, 4 GND."
 		(exclude_from_sim no)
 		(at 292.86 259.33 0)
 		(effects
@@ -8189,7 +8189,7 @@
 		)
 		(uuid "bf54b742-5002-460f-986e-f1c5c5d176b2")
 	)
-	(text "Entkopplung +3V3"
+	(text "Decoupling +3V3"
 		(exclude_from_sim no)
 		(at 20.78 277.73 0)
 		(effects
@@ -8203,7 +8203,7 @@
 		)
 		(uuid "6d940c27-b8fa-4956-87f9-b0cf21f40af6")
 	)
-	(text "Entkopplung +1V2 / +5V"
+	(text "Decoupling +1V2 / +5V"
 		(exclude_from_sim no)
 		(at 152.23 277.73 0)
 		(effects
@@ -8217,7 +8217,7 @@
 		)
 		(uuid "4dae04ac-fc21-460d-9c46-e550a06cd243")
 	)
-	(text "Testpunkte"
+	(text "Test points"
 		(exclude_from_sim no)
 		(at 206.99 277.73 0)
 		(effects
@@ -8231,7 +8231,7 @@
 		)
 		(uuid "ab4bc250-e6a2-45d0-b5df-5dff69965e37")
 	)
-	(text "ERC-Hilfssymbole"
+	(text "ERC helper symbols"
 		(exclude_from_sim no)
 		(at 20.78 317.71 0)
 		(effects
@@ -18045,7 +18045,7 @@
 				)
 			)
 		)
-		(property "Description" "Optional CAN: 3,3-V-Transceiver, TX=GPIO21, RX=GPIO16"
+		(property "Description" "Optional CAN: 3.3 V transceiver, TX=GPIO21, RX=GPIO16"
 			(at 365.76 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -23224,7 +23224,7 @@
 				)
 			)
 		)
-		(property "Description" "onsemi FXL6408 8-bit I2C GPIO expander, UQFN-16 1.8x2.6 mm 0.4 mm, Adresse 0x43 (ADDR=GND) / 0x44"
+		(property "Description" "onsemi FXL6408 8-bit I2C GPIO expander, UQFN-16 1.8x2.6 mm 0.4 mm, address 0x43 (ADDR=GND) / 0x44"
 			(at 317.5 177.8 0)
 			(hide yes)
 			(show_name no)
