@@ -1,0 +1,186 @@
+(footprint "WSON-8_TI_DQW0008B_2.5x2mm_P0.5mm"
+	(version 20260206)
+	(generator "copperpour")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TI WSON-8 DQW0008B 2.5x2mm P0.5mm ohne Mittelpad, Loetflaechen nach TI SLOS877C (1.95mm Reihenabstand, 0.95x0.25mm). Passt auch fuer DQF0008A 2x2mm (TMP451)")
+	(property "Reference" "REF**"
+		(at 0 -2.25 0)
+		(layer "F.SilkS")
+		(uuid "08ea341e-0d4f-49b8-ae0b-37a674ad0289")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WSON-8_TI_DQW0008B_2.5x2mm_P0.5mm"
+		(at 0 2.25 0)
+		(layer "F.Fab")
+		(uuid "d6797209-c306-4f72-96f2-73ac76d40e3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e12bc2f0-6375-476f-8ed0-000316002e50")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e03effb-0755-4e3e-9e0c-8bfd09eee9e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.24 -1.11)
+		(end 0.24 -1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e3a33b15-94f3-4631-8f59-05dd412f2656")
+	)
+	(fp_line
+		(start -0.24 1.11)
+		(end 0.24 1.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ba2757da-4e58-4dfe-853a-3c40e60e3658")
+	)
+	(fp_circle
+		(center -1.85 -0.75)
+		(end -1.7 -0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "42c503e1-099c-41cc-bf6a-58fad2bc0a03")
+	)
+	(fp_rect
+		(start -1.7 -1.25)
+		(end 1.7 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "44493eb8-0c7e-48b8-84a9-114c299c1c2a")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 -0.5) (xy -0.75 -1) (xy 1.25 -1) (xy 1.25 1) (xy -1.25 1)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7d5c980f-e794-4d3d-ada4-f38e59572599")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "477408c2-01ff-4418-8983-7095802f648c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.975 -0.75)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "9eaaf302-e137-41ef-91e8-bb3e8211c134")
+	)
+	(pad "2" smd roundrect
+		(at -0.975 -0.25)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "a4c3ef91-91b1-4a9e-8f5d-3b8e09356fc9")
+	)
+	(pad "3" smd roundrect
+		(at -0.975 0.25)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "81a02167-3823-44f2-b092-b5a0e8167097")
+	)
+	(pad "4" smd roundrect
+		(at -0.975 0.75)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "24b6299c-5691-406b-8a46-22d6c55a74a9")
+	)
+	(pad "5" smd roundrect
+		(at 0.975 0.75)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "8c6961f5-e516-4475-86e4-af5bc8661b92")
+	)
+	(pad "6" smd roundrect
+		(at 0.975 0.25)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "230b1444-1552-4222-92f5-f0d15c5c4022")
+	)
+	(pad "7" smd roundrect
+		(at 0.975 -0.25)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "58a74dc6-7a3c-4a98-8786-127b4d683846")
+	)
+	(pad "8" smd roundrect
+		(at 0.975 -0.75)
+		(size 0.95 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "52256c55-56ed-4b30-8e31-e2c9ab7b6619")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1.25 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

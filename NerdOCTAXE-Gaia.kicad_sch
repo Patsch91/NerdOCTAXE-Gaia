@@ -12,20 +12,9 @@
 		(comment 1 "CERN-OHL-S-2.0")
 	)
 	(lib_symbols)
-	(text "NerdOCTAXE-Gaia  -  8x BM1373, 2x TPS53667 (je 5+1 Phasen), T-Display-S3\nAlle Blaetter sind ueber globale Labels verbunden (VDD_A, VDD_B, SCL, SDA, PWR_EN, VR_RDY, VR_ALERT, LDO_EN, UART, ASIC-Kette)."
-		(exclude_from_sim no)
-		(at 30 30 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-			)
-			(justify left top)
-		)
-		(uuid "27e5c46d-ee64-4b85-95b0-918a194709a9")
-	)
 	(sheet
-		(at 100 110)
-		(size 50 35)
+		(at 111 106)
+		(size 75 40)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -40,7 +29,7 @@
 		)
 		(uuid "1d83d609-60e8-4088-b790-1ba4fdeeceac")
 		(property "Sheetname" "ASIC 0-3"
-			(at 100 109.2884 0)
+			(at 111 105.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51,7 +40,7 @@
 			)
 		)
 		(property "Sheetfile" "asic_a.kicad_sch"
-			(at 100 145.5846 0)
+			(at 111 146.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -70,8 +59,8 @@
 		)
 	)
 	(sheet
-		(at 30 110)
-		(size 50 35)
+		(at 18 106)
+		(size 75 40)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -86,7 +75,7 @@
 		)
 		(uuid "5170d376-8c2e-40db-9f61-bd8a22c63f4d")
 		(property "Sheetname" "Steuerung + Sensorik"
-			(at 30 109.2884 0)
+			(at 18 105.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -97,7 +86,7 @@
 			)
 		)
 		(property "Sheetfile" "control.kicad_sch"
-			(at 30 145.5846 0)
+			(at 18 146.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -116,8 +105,8 @@
 		)
 	)
 	(sheet
-		(at 170 110)
-		(size 50 35)
+		(at 204 106)
+		(size 75 40)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -132,7 +121,7 @@
 		)
 		(uuid "53ef32b6-cc50-4ad3-9d03-4cea6a424866")
 		(property "Sheetname" "ASIC 4-7"
-			(at 170 109.2884 0)
+			(at 204 105.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -143,7 +132,7 @@
 			)
 		)
 		(property "Sheetfile" "asic_b.kicad_sch"
-			(at 170 145.5846 0)
+			(at 204 146.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -162,8 +151,8 @@
 		)
 	)
 	(sheet
-		(at 170 50)
-		(size 50 35)
+		(at 204 46)
+		(size 75 40)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -178,7 +167,7 @@
 		)
 		(uuid "a01ff35c-90ec-439f-ad92-916aa6683ce8")
 		(property "Sheetname" "Vcore B"
-			(at 170 49.2884 0)
+			(at 204 45.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -189,7 +178,7 @@
 			)
 		)
 		(property "Sheetfile" "vcore_b.kicad_sch"
-			(at 170 85.5846 0)
+			(at 204 86.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -208,8 +197,8 @@
 		)
 	)
 	(sheet
-		(at 30 50)
-		(size 50 35)
+		(at 18 46)
+		(size 75 40)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -224,7 +213,7 @@
 		)
 		(uuid "ae1c08a4-1dca-4cf5-a8a8-6433ac9cfe0c")
 		(property "Sheetname" "Eingang + Versorgung"
-			(at 30 49.2884 0)
+			(at 18 45.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -235,7 +224,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 30 85.5846 0)
+			(at 18 86.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -254,8 +243,8 @@
 		)
 	)
 	(sheet
-		(at 100 50)
-		(size 50 35)
+		(at 111 46)
+		(size 75 40)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -270,7 +259,7 @@
 		)
 		(uuid "d492521d-b2bd-4f0d-81d9-e0b7c1d42fb0")
 		(property "Sheetname" "Vcore A"
-			(at 100 49.2884 0)
+			(at 111 45.2884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -281,7 +270,7 @@
 			)
 		)
 		(property "Sheetfile" "vcore_a.kicad_sch"
-			(at 100 85.5846 0)
+			(at 111 86.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -305,4 +294,114 @@
 		)
 	)
 	(embedded_fonts no)
+	(text "12-V-Eingang (XT90), TVS, Ferrite\nF1 -> +12V_A   20 A\nF2 -> +12V_B   20 A\nF3 -> +12V_AUX   3 A\n5 V (AP3211), 0,8 V und 1,2 V (MCP1824)"
+		(exclude_from_sim no)
+		(at 22 51 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "c761d100-6473-4835-ac32-a418117ac328")
+	)
+	(text "TPS53667, PMBus 0x71\n5 Phasen CSD95472Q5MC (+1 optional)\n+12V_A -> VDD_A"
+		(exclude_from_sim no)
+		(at 115 51 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "6f8e923e-71de-43e7-8f60-ceb914d79f37")
+	)
+	(text "TPS53667, PMBus 0x72\n5 Phasen CSD95472Q5MC (+1 optional)\n+12V_B -> VDD_B"
+		(exclude_from_sim no)
+		(at 208 51 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "4b4fb39e-3f9b-4f91-b6b3-8f1551ae95ce")
+	)
+	(text "T-Display-S3 (ESP32-S3)\nLüfterregler EMC2302, 2 Lüfter\nTemperatur: 4x TMP1075, 2x TMP451\nPegelwandler 3,3 V <-> 1,2 V\nCAN (optional, DNP)"
+		(exclude_from_sim no)
+		(at 22 111 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "af33a9e8-fd4b-4d8a-81bc-6109e54cd722")
+	)
+	(text "4x BM1373 an VDD_A\n25-MHz-Takt (1,2 V)\nKette: ESP32 -> ASIC 0 ... 3"
+		(exclude_from_sim no)
+		(at 115 111 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "e7d8431e-ccd9-45a8-b59d-22b3dc446d7e")
+	)
+	(text "4x BM1373 an VDD_B\nKette: ASIC 4 ... 7 (Ende)"
+		(exclude_from_sim no)
+		(at 208 111 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "f0cae408-f723-4153-9b51-ddff275ea0e1")
+	)
+	(text "NerdOCTAXE-Gaia"
+		(exclude_from_sim no)
+		(at 18 24 0)
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.7)
+				(bold yes)
+				(color 0 60 140 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "98fb611c-c66b-4415-8003-0bdc01237096")
+	)
+	(text "8x BM1373, 2x TPS53667 (je 5+1 Phasen), T-Display-S3"
+		(exclude_from_sim no)
+		(at 18 30 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 60 60 60 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a3e26f7-c5c7-4d2e-a723-2cefa206bf4a")
+	)
+	(text "Alle Blätter sind über globale Labels verbunden (VDD_A, VDD_B, SCL, SDA, PWR_EN, VR_RDY, VR_ALERT, LDO_EN, UART, ASIC-Kette).\nDoppelklick auf einen Kasten öffnet das Blatt."
+		(exclude_from_sim no)
+		(at 18 154 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify left top)
+		)
+		(uuid "fd29193a-2a1c-4431-a182-08ea7b38d3c0")
+	)
 )
