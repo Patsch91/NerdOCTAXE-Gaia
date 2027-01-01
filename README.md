@@ -7,9 +7,18 @@
   Two independent core voltage regulators · T-Display-S3 · 12 V input · KiCad 10
 </p>
 
-> [!WARNING]
-> **Rev 0.1 is an untested prototype design.** No board has been built or powered up yet.
-> Please do not order or build it until the first prototype has been verified (see [Status](#status)).
+> [!CAUTION]
+> ## ⚠️ Untested prototype: not built, not tested
+>
+> **Rev 0.1 exists only as a design.** The board has not been manufactured yet, and no real-world tests
+> have been done. So far it has only been checked on the computer (ERC, DRC and design review).
+>
+> - **Do not expect everything to work.** There may be design errors that only show up on real hardware,
+>   and later revisions may change the schematic, layout and parts.
+> - **Values in this README are design targets**, not measurements.
+> - **No prototype is scheduled yet.** When a first board can be built depends mainly on the availability
+>   of the BM1373. If you have the parts and the experience to try it yourself, feedback is very welcome.
+>   Until a board has been verified (see [Status](#status)), building one is entirely at your own risk.
 
 <p align="center">
   <img src="images/board-top.png" width="49%" alt="Board, top side (render)">
@@ -29,6 +38,7 @@ regulator, its own fuse and its own CPU cooler, which spreads current and heat a
 | **Core voltage** | 2× TPS53667 with CSD95472Q5MC power stages, 5 phases each, optional 6th phase |
 | **Controller** | LilyGO T-Display-S3 (ESP32-S3 with display, Wi-Fi) |
 | **Input** | 12 V DC via XT90, on the top (J10) or the bottom (J12) |
+| **3.3 V supply** | on-board AP3211 buck with automatic switchover (TPS2116) to the T-Display-S3 when only USB is connected |
 | **Cooling** | 2× Thermalright AXP120-X67, LGA115x hole pattern (75 × 75 mm) |
 | **Fans** | 2× 4-pin PWM with speed readout (EMC2302) |
 | **Temperature sensing** | every ASIC individually, plus 4 board sensors |
@@ -38,9 +48,12 @@ regulator, its own fuse and its own CPU cooler, which spreads current and heat a
 
 ## Status
 
+**Current stage: design only. No board has been produced or tested yet.**
+
 - [x] Schematic complete, ERC without errors
 - [x] Layout complete
 - [ ] Final DRC and production files
+- [ ] First prototype boards manufactured
 - [ ] First prototype assembled
 - [ ] Voltages, phase detection and temperatures verified
 - [ ] Hashrate, power and thermals measured
@@ -57,7 +70,11 @@ flowchart LR
     F2 --> VB["Vcore B<br/>TPS53667 · 0x72"]
     F3 --> FAN["Fans"]
     F3 --> V5["5 V buck"]
+    F3 --> V33["3.3 V buck<br/>AP3211"]
     V5 --> ESP["T-Display-S3"]
+    V33 -- "with 12 V" --> MUX["3.3 V switchover<br/>TPS2116"]
+    ESP -- "USB only" --> MUX
+    MUX --> SENS["3.3 V rail<br/>sensors, logic"]
     VA --> A["ASIC 0–3<br/>cooler 1"]
     VB --> B["ASIC 4–7<br/>cooler 2"]
     ESP -- "UART" --> A
@@ -103,11 +120,11 @@ from KiCad. These items are ordered separately:
 | **Power connector** | J10, top side | J12, bottom side. Fit only one of the two |
 | **Phases, half A** | R69 fitted: 5 phases | Remove R69 **and** fit all phase 6 parts: 6 phases |
 | **Phases, half B** | R569 fitted: 5 phases | Remove R569 **and** fit all phase 6 parts: 6 phases |
-| **Voltage sensing, half A** | R29 / R30: at the ASICs | R46 / R48: at the regulator output |
-| **Voltage sensing, half B** | R529 / R530: at the ASICs | R546 / R548: at the regulator output |
+| **Voltage sensing, half A** | R29 / R30: at the ASICs | R46 / R48: at the regulator output, for testing |
+| **Voltage sensing, half B** | R529 / R530: at the ASICs | R546 / R548: at the regulator output, for testing |
 | **CAN bus** | not fitted | Fit U39, U40, SW1, J11, J13 and the parts around them |
 
-**Never fit both sensing pairs of one half at the same time.**
+**Never fit both sensing pairs of one half at the same time.** 
 
 CAN switch SW1: switch 1 ON = slave, switch 2 ON = 120 Ω termination (first and last device only).
 
@@ -115,6 +132,15 @@ CAN switch SW1: switch 1 ON = slave, switch 2 ON = 120 Ω termination (first and
 
 The board has twelve isolated M3 holes. **H9 and H10** in the centre end up underneath the coolers, so
 fit their standoffs **before** mounting the coolers. Washers on these two must not exceed 7 mm.
+
+### 3.3 V supply and USB-only checks
+
+- **With 12 V:** the on-board 3.3 V buck (AP3211, behind F3) supplies the 3.3 V rail and has priority.
+- **USB only:** the TPS2116 switches the rail over to the 3.3 V output of the T-Display-S3.
+
+This is meant for hand assembly: solder one ASIC at a time and check it through its temperature sensor,
+with only USB connected and without 12 V or coolers. In this mode, keep the load on the 3.3 V rail below
+about 100 mA. Mining always needs 12 V and both coolers.
 
 ### First power-up
 
@@ -136,22 +162,7 @@ prepared or released. It is planned to:
 - read every ASIC temperature individually
 
 
-## Repository
 
-| File / folder | Content |
-|---|---|
-| `NerdOCTAXE-Gaia.kicad_pro` | KiCad 10 project, open this one |
-| `NerdOCTAXE-Gaia.kicad_pcb` | Layout |
-| `NerdOCTAXE-Gaia.kicad_sch` | Top-level schematic sheet |
-| `power.kicad_sch` | 12 V input, fuses, 5 V, 0.8 V and 1.2 V supplies |
-| `vcore_a.kicad_sch`, `vcore_b.kicad_sch` | Core voltage regulators |
-| `asic_a.kicad_sch`, `asic_b.kicad_sch` | ASICs 0–3 and 4–7 |
-| `control.kicad_sch` | T-Display-S3, fans, temperature sensors, CAN |
-| `NerdOCTAXE-Gaia.kicad_sym`, `NerdOCTAXE-Gaia.pretty/` | Project symbols and footprints |
-| `3d/` | 3D models |
-
-Some manufacturer 3D models may not be redistributed and are therefore missing from this repository.
-The layout is unaffected, but those parts will not show up in KiCad's 3D viewer.
 
 ## Credits
 
