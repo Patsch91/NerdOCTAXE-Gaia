@@ -245644,7 +245644,7 @@
 		(layer "Edge.Cuts")
 		(uuid "d10ebe75-4e4f-40c9-b440-2829007490d6")
 	)
-	(gr_text "3A  FANS + 5V"
+	(gr_text "3A  FANS + AUX"
 		(at 99.2 56.6 0)
 		(layer "F.SilkS")
 		(uuid "d45997db-e230-4fdd-878a-131990180a8b")
