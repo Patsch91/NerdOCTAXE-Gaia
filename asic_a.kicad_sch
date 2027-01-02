@@ -6100,7 +6100,7 @@
 		)
 		(uuid "416832fd-c45a-4cca-8e29-b9bb248d94cd")
 	)
-	(text "Chain: ESP32 -> ASIC 0 -> ... -> ASIC 7 (CI/RO/CLK/NRST/BI/BO). 25 MHz clock (1.2 V oscillator) at ASIC 0.\nROSC_SEL and LITE_PAD: 1k each to GND. VDD1..3 decoupled through a chain of 1 µF capacitors."
+	(text "Chain: ESP32 -> ASIC 0 -> ... -> ASIC 7 (CI/RO/CLK/NRST/BI/BO). 25 MHz clock (1.2 V oscillator) at ASIC 0.\nROSC_SEL: open by default, fit R70 to R77 (1k to GND) to compare. LITE_PAD: 1k to GND. VDD1..3 decoupled through a chain of 1 µF capacitors."
 		(exclude_from_sim no)
 		(at 21.78 253.41 0)
 		(effects
@@ -15525,7 +15525,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5e950966-0731-4c72-a4be-58adfcb0fa73")
 		(property "Reference" "R76"
 			(at 153.53 165.22 0)
@@ -18341,7 +18341,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "79b5a730-e56c-4b16-8c39-3ef1c9b36d05")
 		(property "Reference" "R75"
 			(at 68.44 165.22 0)
@@ -20560,7 +20560,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9b0a2823-3c5a-4ff9-92e7-4f7a91700430")
 		(property "Reference" "R77"
 			(at 228.46 169.03 0)
@@ -21515,7 +21515,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a53484b8-fa20-4a58-88da-5097553ff631")
 		(property "Reference" "R71"
 			(at 336.41 169.03 0)
